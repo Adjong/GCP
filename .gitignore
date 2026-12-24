@@ -1,0 +1,23 @@
+# Terraform working files and state (state can contain secrets)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Variable files often hold secrets
+*.tfvars
+*.tfvars.json
+
+# Keys and credentials
+*.pem
+*.key
+.env
+gha-creds-*.json
+*service-account*.json
+
+# Windows and Office clutter
+Thumbs.db
+desktop.ini
+~$*
