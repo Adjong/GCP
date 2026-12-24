@@ -3,6 +3,7 @@ resource "google_compute_instance" "linux" {
   name         = "linux-01"
   machine_type = "e2-micro"      # smallest size: 1 GB of memory
   zone         = "us-central1-a"
+  resource_policies = [google_compute_resource_policy.nightly_stop.id]
 
   # The disk it starts from, with Debian 13 installed
   boot_disk {
