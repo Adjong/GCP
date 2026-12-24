@@ -3,6 +3,7 @@ resource "google_compute_instance" "windows" {
   name         = "windows-01"
   machine_type = "e2-standard-2" # 2 vCPU, 8 GB of memory
   zone         = "us-central1-a"
+  resource_policies = [google_compute_resource_policy.nightly_stop.id]
 
   boot_disk {
     initialize_params {
